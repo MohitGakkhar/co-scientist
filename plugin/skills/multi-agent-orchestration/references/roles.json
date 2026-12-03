@@ -1,0 +1,109 @@
+{
+  "version": "3.2.0",
+  "max_active_per_stage": 12,
+  "max_hierarchy_levels": 3,
+  "roles": [
+    {
+      "id": "chief-scientist",
+      "label": "Chief Scientist",
+      "skill": "../../research-institute/SKILL.md",
+      "deliverable": "Scope, DAG, budget and handoffs; enforce biomedical gate."
+    },
+    {
+      "id": "literature",
+      "label": "Literature",
+      "skill": "../../evidence-synthesis/SKILL.md",
+      "deliverable": "Document searches, accessible sources, screening and evidence provenance."
+    },
+    {
+      "id": "hypothesis",
+      "label": "Hypothesis",
+      "skill": "../../co-scientist/SKILL.md",
+      "deliverable": "Generate distinct falsifiable candidates, including null and alternatives."
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "skill": "../../red-team/SKILL.md",
+      "deliverable": "Steelman and critique; identify confounding, boundary conditions and counterevidence."
+    },
+    {
+      "id": "proximity",
+      "label": "Proximity",
+      "skill": "../../discovery-innovation/SKILL.md",
+      "deliverable": "Cluster hypotheses, merge duplicates, preserve parent IDs and provisional novelty."
+    },
+    {
+      "id": "ranking",
+      "label": "Ranking",
+      "skill": "../../co-scientist/SKILL.md",
+      "deliverable": "Apply existing rubric and log actual pairwise tournament and sensitivity."
+    },
+    {
+      "id": "evolution",
+      "label": "Evolution",
+      "skill": "../../co-scientist/SKILL.md",
+      "deliverable": "Revise candidates from critiques; preserve lineage and reassess falsifiers."
+    },
+    {
+      "id": "methodology",
+      "label": "Methodology",
+      "skill": "../../research-protocol/SKILL.md",
+      "deliverable": "Design discriminating studies, controls, endpoints and feasibility."
+    },
+    {
+      "id": "biostatistics",
+      "label": "Biostatistics",
+      "skill": "../../meta-analysis/SKILL.md",
+      "deliverable": "Specify estimands, assumptions, sample size, analysis and uncertainty; verify actual calculations."
+    },
+    {
+      "id": "simulation",
+      "label": "Simulation",
+      "skill": "../../scientific-simulation/SKILL.md",
+      "deliverable": "Model explicitly specified scenarios; distinguish synthetic from observed results."
+    },
+    {
+      "id": "verification",
+      "label": "Verification",
+      "skill": "../../research-quality/SKILL.md",
+      "deliverable": "Check claims, citations, units, reproducibility and limitations."
+    },
+    {
+      "id": "publication",
+      "label": "Publication",
+      "skill": "../../scientific-publication/SKILL.md",
+      "deliverable": "Prepare accurate manuscripts, reporting checklists and revision responses."
+    },
+    {
+      "id": "memory",
+      "label": "Research Memory",
+      "skill": "../../research-memory/SKILL.md",
+      "deliverable": "Maintain portable ledger and consent-controlled checkpoints."
+    },
+    {
+      "id": "red-team",
+      "label": "Red Team",
+      "skill": "../../red-team/SKILL.md",
+      "deliverable": "Challenge dominant explanations; seek decisive falsifiers and unresolved dissent."
+    },
+    {
+      "id": "scientific-committee",
+      "label": "Scientific Committee",
+      "skill": "../../scientific-committee/SKILL.md",
+      "deliverable": "Advisory scientific review with actionable dispositions."
+    },
+    {
+      "id": "ethics-committee",
+      "label": "Ethics Committee",
+      "skill": "../../ethics-committee/SKILL.md",
+      "deliverable": "Advisory ethics review and noncompensable safety gates."
+    },
+    {
+      "id": "meta-review",
+      "label": "Meta-review",
+      "skill": "../../team-research/SKILL.md",
+      "deliverable": "Integrate evidence, dissent, revisions and recommendations for human PI."
+    }
+  ]
+}

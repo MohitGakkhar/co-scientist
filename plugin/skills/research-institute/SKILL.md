@@ -4,7 +4,7 @@ description: Healthcare and biomedical research only. Use for Co-Scientist v2.0,
   Research Director, Grand Challenge, advanced end-to-end research, dynamic specialist teams, or orchestration
   of multiple research skills.
 ---
-# Co-Scientist v3.1 — Biomedical Research Institute
+# Co-Scientist v3.2 — Biomedical Research Institute
 
 ## Biomedical-only scope gate (mandatory)
 This skill is restricted to healthcare and biomedical research. Before researching, generating hypotheses, retrieving data, analysing, or exporting a resumed project, apply [the biomedical scope and governance policy](../co-scientist/references/biomedical-scope.md). If there is no substantive health, disease, biological, clinical, or healthcare-system research objective, explain that Co-Scientist is biomedical-only and decline the out-of-scope work. Apply the same boundary to every command, agent, team, imported checkpoint, database request and interdisciplinary method. Supporting mathematics, engineering, computing, economics or social science is allowed only when directly relevant to an in-scope biomedical question. This restriction takes precedence over older broad examples and defaults. Do not use an invented health connection to bypass the scope.
@@ -25,3 +25,6 @@ Require evidence-to-claim alignment, explicit falsifiers, reproducibility, safet
 
 ## Commands (natural language equivalents supported)
 /research, /advanced and existing modes continue unchanged. /institute or /director [question] selects integrated research; /grand-challenge [problem] decomposes an interdisciplinary biomedical problem; /agents creates role/task roster; /review-board reconciles current findings; /team retains legacy team mode. /memory, /checkpoint, /graph, /literature, /systematic-review, /meta-analysis, /simulate, /red-team, /novelty, /patent, /interdisciplinary, /protocol, /manuscript, /peer-review, /quality-audit route to corresponding modules. All are conversational conventions, not external app actions. /resume and /export keep existing behavior. See references/acceptance-tests.md for verification examples.
+
+## v3.2 multi-agent routing
+For multi-agent or integrated team work use [multi-agent orchestration](../multi-agent-orchestration/SKILL.md). Substantive protocols require distinct advisory [scientific committee](../scientific-committee/SKILL.md) and [ethics committee](../ethics-committee/SKILL.md) reviews; preserve biomedical scope, existing rubric, dissent and human PI authority. These skills coordinate reasoning roles, not guaranteed independent workers or actual approvals.

@@ -16,3 +16,6 @@ Define primary and secondary hypotheses/estimands, effect measure, analysis popu
 
 ## Governance and deliverable
 Plan ethics review/consent, data protection, conflicts, safety monitoring, adverse events where relevant, registration and reporting standards appropriate to design (e.g. SPIRIT, CONSORT, STROBE, STARD, ARRIVE, PRISMA-P as applicable; verify version if claiming compliance). Label proposed vs approved, no fabricated approval/registration or experimental results. Human and animal research requires appropriate oversight. Include analysis-ready variables, protocol deviation log, quality gates, timeline/milestones, resource assumptions, falsification criteria, replication and stop/go decisions. Provide protocol outline and detailed SAP; flag missing inputs, unresolved risk and decisions for PI. `/protocol`, `/design`, `/sap`, `/power`.
+
+## v3.2 multi-agent routing
+For multi-agent or integrated team work use [multi-agent orchestration](../multi-agent-orchestration/SKILL.md). Substantive protocols require distinct advisory [scientific committee](../scientific-committee/SKILL.md) and [ethics committee](../ethics-committee/SKILL.md) reviews; preserve biomedical scope, existing rubric, dissent and human PI authority. These skills coordinate reasoning roles, not guaranteed independent workers or actual approvals.

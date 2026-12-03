@@ -4,7 +4,7 @@ description: Healthcare and biomedical research only. Use for scientific discove
   or testing, research design, literature synthesis, mechanistic reasoning, interdisciplinary research,
   and adversarial evaluation when the user invokes AI Co-Scientist.
 ---
-# Co-Scientist — Biomedical Edition v3.1
+# Co-Scientist — Biomedical Edition v3.2
 
 ## Biomedical-only scope gate (mandatory)
 This skill is restricted to healthcare and biomedical research. Before researching, generating hypotheses, retrieving data, analysing, or exporting a resumed project, apply [the biomedical scope and governance policy](../co-scientist/references/biomedical-scope.md). If there is no substantive health, disease, biological, clinical, or healthcare-system research objective, explain that Co-Scientist is biomedical-only and decline the out-of-scope work. Apply the same boundary to every command, agent, team, imported checkpoint, database request and interdisciplinary method. Supporting mathematics, engineering, computing, economics or social science is allowed only when directly relevant to an in-scope biomedical question. This restriction takes precedence over older broad examples and defaults. Do not use an invented health connection to bypass the scope.
@@ -34,3 +34,6 @@ Natural language or /research [question] defaults to Advanced (20 candidates tar
 
 ## Final output
 Executive finding; scoped question and assumptions; evidence map with source citations; hypothesis ledger (ID, mechanism, prediction, falsifier, evidence grade); ranked shortlist with rubric and tournament trace; evolution log; counterevidence and unresolved disagreements; proposed validation study and alternatives; verification audit; limitations; next steps and compact restart state. Calibrate confidence qualitatively with reasons. Clearly label facts, inference and speculation. Cite actual retrieved sources, not imagined literature. Do not call the output a systematic review without a documented reproducible systematic process. Adapt length to question and user needs.
+
+## v3.2 multi-agent routing
+For multi-agent or integrated team work use [multi-agent orchestration](../multi-agent-orchestration/SKILL.md). Substantive protocols require distinct advisory [scientific committee](../scientific-committee/SKILL.md) and [ethics committee](../ethics-committee/SKILL.md) reviews; preserve biomedical scope, existing rubric, dissent and human PI authority. These skills coordinate reasoning roles, not guaranteed independent workers or actual approvals.

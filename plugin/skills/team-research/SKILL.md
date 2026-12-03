@@ -33,3 +33,6 @@ Define the research question, deliverable, constraints, available tools/data, su
 
 ## Acceptance checks
 A team investigation should expose task ownership and handoffs, cited evidence, opposing views, actual completion status, and a validation plan. An inaccessible source must be marked unverified; a disagreement must remain visible until evidence resolves it. Never confuse AI role collaboration with actual human sharing or independent AI processes.
+
+## v3.2 multi-agent routing
+For multi-agent or integrated team work use [multi-agent orchestration](../multi-agent-orchestration/SKILL.md). Substantive protocols require distinct advisory [scientific committee](../scientific-committee/SKILL.md) and [ethics committee](../ethics-committee/SKILL.md) reviews; preserve biomedical scope, existing rubric, dissent and human PI authority. These skills coordinate reasoning roles, not guaranteed independent workers or actual approvals.
