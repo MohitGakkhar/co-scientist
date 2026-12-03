@@ -1,2 +1,22 @@
-# co-scientist
-Official Co-Scientist Biomedical Research Platform
+# Co-Scientist v3.1.0
+
+Biomedical research assistant by Dr. Mohit Gakkhar. This repository hosts the website, complete GitHub distribution, and public source copy of the 14 research skills.
+
+- [Website](https://mohitgakkhar.github.io/co-scientist/)
+- [Download plugin ZIP](https://mohitgakkhar.github.io/co-scientist/downloads/Co-Scientist-v3.1.0.zip)
+- [Source](plugin/)
+- [Support](https://mohitgakkhar.github.io/co-scientist/support.html)
+- [Privacy policy](https://mohitgakkhar.github.io/co-scientist/privacy.html)
+- [Terms of service](https://mohitgakkhar.github.io/co-scientist/terms.html)
+
+## Installation and execution
+
+Extract the ZIP into a directory; the package contains both manifests at the archive root and the skills folder. Use a compatible plugin/skills host according to its own documented installation requirements. GitHub Pages is static hosting: it neither supplies an AI model nor executes the Python scripts. The private ChatGPT installation and directory visibility are unchanged. This is not an approved public ChatGPT plugin listing.
+
+## NCBI adapter
+
+The adapter and offline fixture tests are under `plugin/skills/ncbi-research/scripts/`. From that directory run `python -m unittest -v test_ncbi.py`. Live retrieval needs network access and appropriate runtime configuration. Never enter patient identifiers or secret keys in public issues or commits. Offline tests passed locally; live NCBI and full host installation are unverified.
+
+## Distribution notes
+
+The hosted package contains 26 files. All 14 skills are copied from the verified current release; public manifest metadata is sanitized and the PNG logo is a smaller web-optimized derivative of the original artwork. No open-source license has been selected; public availability does not by itself grant unrestricted redistribution rights. Intended research assistance only, not autonomous clinical advice or institutional ethics approval.

@@ -1,0 +1,29 @@
+{
+  "interface": {
+    "category": "Scientific Research",
+    "defaultPrompt": [
+      "Investigate a research question in Advanced mode.",
+      "Challenge my hypothesis and design a falsification test.",
+      "Compare competing scientific explanations with a hypothesis tournament."
+    ],
+    "developerName": "Dr. Mohit Gakkhar",
+    "displayName": "Co-Scientist",
+    "longDescription": "AI-assisted research workflows for clinicians, biomedical scientists and healthcare researchers. Generate, challenge and rank testable hypotheses; develop literature searches, evidence syntheses, clinical study protocols, meta-analyses, reproducible analysis plans, research checkpoints and manuscript drafts. Includes simulated scientific and ethics review perspectives. NCBI adapter execution requires a compatible network-enabled runtime; live retrieval is not guaranteed. Uses available host tools and clearly labels access limitations, unverified evidence and planned versus completed work. For research assistance only; not an autonomous clinical decision system, institutional ethics approval or replacement for qualified human oversight. Do not enter identifiable patient data.",
+    "shortDescription": "Biomedical research assistant",
+    "logo": "./assets/logo.png",
+    "composerIcon": "./assets/logo.png",
+    "capabilities": [],
+    "websiteURL": "https://mohitgakkhar.github.io/co-scientist/",
+    "supportURL": "https://mohitgakkhar.github.io/co-scientist/support.html",
+    "privacyPolicyURL": "https://mohitgakkhar.github.io/co-scientist/privacy.html",
+    "termsOfServiceURL": "https://mohitgakkhar.github.io/co-scientist/terms.html"
+  },
+  "name": "ai-co-scientist",
+  "version": "3.1.0",
+  "description": "Healthcare and biomedical research institute with NCBI E-utilities adapter, evidence synthesis, clinical research, reproducible analysis and user-controlled research vault workflows.",
+  "author": {
+    "name": "Dr. Mohit Gakkhar"
+  },
+  "keywords": [],
+  "skills": "./skills"
+}

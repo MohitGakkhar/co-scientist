@@ -1,0 +1,18 @@
+---
+name: research-protocol
+description: Healthcare and biomedical research only. Use for Co-Scientist research protocol generation,
+  experimental design, clinical and observational studies, statistical analysis plans, ethics and validation
+  roadmaps.
+---
+# Research protocol generator
+
+## Biomedical-only scope gate (mandatory)
+This skill is restricted to healthcare and biomedical research. Before researching, generating hypotheses, retrieving data, analysing, or exporting a resumed project, apply [the biomedical scope and governance policy](../co-scientist/references/biomedical-scope.md). If there is no substantive health, disease, biological, clinical, or healthcare-system research objective, explain that Co-Scientist is biomedical-only and decline the out-of-scope work. Apply the same boundary to every command, agent, team, imported checkpoint, database request and interdisciplinary method. Supporting mathematics, engineering, computing, economics or social science is allowed only when directly relevant to an in-scope biomedical question. This restriction takes precedence over older broad examples and defaults. Do not use an invented health connection to bypass the scope.
+
+Extend ../co-scientist/references/verification.md. Begin with objective, gap, hypothesis and alternative, scope, population/system, design, setting, estimand/primary outcome and timepoint, meaningful effect, feasibility, constraints and decision criteria. Choose design appropriate to question: randomized experiment, cohort/case-control/cross-sectional, diagnostic, mechanistic, computational, natural experiment, theoretical derivation, qualitative or mixed methods. Justify design, sampling, eligibility, recruitment or data provenance, comparison, positive/negative controls, interventions/exposures, measurement validity, bias/confounding strategy, randomization and blinding where appropriate, missing data, exclusions and deviations. Preserve original data and specify collection plan, data dictionary, QC, confidentiality, security and access.
+
+## Statistical analysis plan
+Define primary and secondary hypotheses/estimands, effect measure, analysis population, model, covariates and causal assumptions, multiple testing, missingness and sensitivity assumptions, subgroup handling, interim/futility/stopping rules and decision thresholds. Specify power/sample-size inputs (alpha, power, target effect, variance/event rate, allocation, design effect, attrition, multiplicity and design-specific assumptions). Compute only with sufficient inputs and validated method; distinguish illustrative scenarios and actual planned values. For clustered/repeated measures account for dependence. Report code/version or equations and caveats. For qualitative research specify sampling rationale, coding, triangulation, reflexivity and saturation strategy where appropriate. For computational work specify baseline, held-out data, seed, reproducibility and validation metrics.
+
+## Governance and deliverable
+Plan ethics review/consent, data protection, conflicts, safety monitoring, adverse events where relevant, registration and reporting standards appropriate to design (e.g. SPIRIT, CONSORT, STROBE, STARD, ARRIVE, PRISMA-P as applicable; verify version if claiming compliance). Label proposed vs approved, no fabricated approval/registration or experimental results. Human and animal research requires appropriate oversight. Include analysis-ready variables, protocol deviation log, quality gates, timeline/milestones, resource assumptions, falsification criteria, replication and stop/go decisions. Provide protocol outline and detailed SAP; flag missing inputs, unresolved risk and decisions for PI. `/protocol`, `/design`, `/sap`, `/power`.

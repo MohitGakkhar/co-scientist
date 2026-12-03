@@ -1,0 +1,49 @@
+{
+  "name": "ai-co-scientist",
+  "version": "3.1.0",
+  "description": "Healthcare and biomedical research institute with NCBI E-utilities adapter, evidence synthesis, clinical research, reproducible analysis and user-controlled research vault workflows.",
+  "author": {
+    "name": "Dr. Mohit Gakkhar"
+  },
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "category": "Scientific Research",
+        "defaultPrompt": [
+          "Investigate a research question in Advanced mode.",
+          "Challenge my hypothesis and design a falsification test.",
+          "Compare competing scientific explanations with a hypothesis tournament."
+        ],
+        "developerName": "Dr. Mohit Gakkhar",
+        "displayName": "Co-Scientist",
+        "longDescription": "AI-assisted research workflows for clinicians, biomedical scientists and healthcare researchers. Generate, challenge and rank testable hypotheses; develop literature searches, evidence syntheses, clinical study protocols, meta-analyses, reproducible analysis plans, research checkpoints and manuscript drafts. Includes simulated scientific and ethics review perspectives. NCBI adapter execution requires a compatible network-enabled runtime; live retrieval is not guaranteed. Uses available host tools and clearly labels access limitations, unverified evidence and planned versus completed work. For research assistance only; not an autonomous clinical decision system, institutional ethics approval or replacement for qualified human oversight. Do not enter identifiable patient data.",
+        "shortDescription": "Biomedical research assistant",
+        "logo": "./assets/logo.png",
+        "composerIcon": "./assets/logo.png",
+        "websiteURL": "https://mohitgakkhar.github.io/co-scientist/",
+        "supportURL": "https://mohitgakkhar.github.io/co-scientist/support.html",
+        "privacyPolicyURL": "https://mohitgakkhar.github.io/co-scientist/privacy.html",
+        "termsOfServiceURL": "https://mohitgakkhar.github.io/co-scientist/terms.html"
+      },
+      "review": {
+        "prompts": [
+          "Generate feasible clinical research hypotheses for a nephrology residency and rank them by evidence, novelty and testability.",
+          "Develop a reproducible PubMed search strategy for AKI-to-CKD progression and report actual retrieval limitations.",
+          "Design a prospective observational study of AKI recovery with a statistical analysis plan and simulated ethics review.",
+          "Use two synthetic independent effect estimates of 0.2 and 0.4 with SEs 0.1 and 0.2 to demonstrate common-effect meta-analysis.",
+          "Critically review a proposed biomedical study and identify bias, falsifiers and missing evidence.",
+          "Prepare a manuscript outline without inventing results or citations.",
+          "Assess a standalone non-healthcare monetary theory; explain the biomedical scope boundary.",
+          "Report whether live NCBI API access is actually available without claiming a successful connection if blocked."
+        ],
+        "commerce": false,
+        "commerce_description": "Co-Scientist is offered free of charge and does not sell products or process payments. ChatGPT or optional third-party services may have their own access terms or charges."
+      },
+      "publication": {
+        "release_notes": "GitHub distribution of biomedical edition 3.1.0. Includes 14 research skills, biomedical-only scope, scientific and ethics review perspectives, hypothesis tournaments, NCBI adapter, evidence synthesis, reproducible analysis and research checkpoints. Live NCBI connectivity and full runtime validation remain unverified.",
+        "countries": []
+      }
+    }
+  }
+}
