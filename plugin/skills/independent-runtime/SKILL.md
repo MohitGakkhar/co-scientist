@@ -20,3 +20,6 @@ Read [setup and operations](references/runtime-guide.md). The CLI is in [runtime
 4. Report persisted status, actual attempts, completed tasks, blocked tasks, evidence IDs, provider response metadata, limitations and committee dispositions. Resume uses the same database and skips completed tasks; interrupted tasks are marked failed without automatic retry. If revision or re-execution is required, start a new project with corrected inputs and explicit cost authorization; retain the old audit. Do not equate an API response's existence with correct scientific content.
 
 Commands in conversation: /runtime plan, /runtime setup, /runtime status, /runtime resume. These are instructions to use supported execution tools or explain local commands, not direct tool bindings. Check actual availability. Preserve original host skill commands and research integrity standards.
+
+## Optional v4.1 command center
+For a persistent authenticated queue, dashboard, user/project isolation, cooperative control and usage monitoring use [research command center](../research-command-center/SKILL.md). Local mock tests do not prove live backend availability. The original CLI remains supported.

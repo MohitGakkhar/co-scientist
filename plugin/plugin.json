@@ -1,6 +1,6 @@
 {
   "name": "ai-co-scientist",
-  "version": "4.0.0",
+  "version": "4.1.0",
   "description": "Healthcare and biomedical research institute with NCBI E-utilities adapter, evidence synthesis, clinical research, reproducible analysis and user-controlled research vault workflows.",
   "author": {
     "name": "Dr. Mohit Gakkhar"
@@ -17,7 +17,7 @@
         ],
         "developerName": "Dr. Mohit Gakkhar",
         "displayName": "Co-Scientist",
-        "longDescription": "Biomedical research assistant with 18 research skills and 17 defined roles. Includes an optional external Python runtime that schedules separate AI API requests, up to eight concurrent workers, persistent SQLite task state and scientific/ethics advisory gates. Requires a user-configured API key, compatible model and running computer or server. No hosted runtime or live API validation is claimed. Research assistance only; not clinical advice, institutional approval or independent scientific replication.",
+        "longDescription": "Biomedical research assistant with 19 skills and 17 defined roles. Optional Python worker runtime and authenticated FastAPI Research Command Center with persistent single-instance SQLite queue, project isolation, cooperative pause/cancel/resume, browser dashboard and recorded token usage with configurable cost estimates. Local fixture integration/security tests and existing runtime tests passed. Requires user-managed infrastructure, API credentials, model and cost authorization for live execution. No cloud backend or live AI connection is claimed. Research assistance only, not clinical advice or institutional approval.",
         "shortDescription": "Biomedical research assistant",
         "logo": "./assets/logo.png",
         "composerIcon": "./assets/logo.png",
@@ -41,7 +41,7 @@
         "commerce_description": "Co-Scientist is offered free of charge and does not sell products or process payments. ChatGPT or optional third-party services may have their own access terms or charges."
       },
       "publication": {
-        "release_notes": "GitHub distribution 4.0.0: external Python worker scheduler, independent API requests, bounded parallelism, persistent SQLite checkpoints, dependency and committee gates. Eight offline mock-worker tests passed; live API and server deployment unverified.",
+        "release_notes": "GitHub distribution 4.1.0: optional FastAPI command center, per-user project isolation, durable single-instance SQLite queue, cooperative job controls, dashboard, usage estimates and Dockerfile. 14 server tests and 8 runtime tests passed offline. Live API, cloud deployment and Docker build unverified.",
         "countries": []
       }
     }

@@ -97,7 +97,7 @@ def config(db): return {r['key']:json.loads(r['value']) for r in db.execute('SEL
 def rows(db): return {r['role']:dict(r) for r in db.execute('SELECT * FROM tasks')}
 def disposition(row): return json.loads(row['result'])['disposition'] if row['status']=='done' else None
 
-def run(path,worker,parallel=4):
+def run(path,worker,parallel=4,control=None):
     if not 1<=parallel<=8: raise WorkerError('parallel must be 1..8')
     with lock(path), contextlib.closing(open_db(path)) as db, cf.ThreadPoolExecutor(max_workers=parallel) as pool:
         cfg=config(db); ids={s['id'] for s in cfg['sources']}; active={}
@@ -105,7 +105,10 @@ def run(path,worker,parallel=4):
         with db: db.execute("UPDATE tasks SET status='failed',error='interrupted; no automatic retry',ended=? WHERE status='running'",(time.time(),))
         while True:
             state=rows(db); progress=False
+            if control is not None and control() != "run":
+                if not active: break
             for role,(deps,instruction) in TASKS.items():
+                if control is not None and control() != 'run': break
                 if state[role]['status']!='pending': continue
                 if not all(state[d]['status'] in TERMINAL for d in deps): continue
                 # Synthesis can document failures, but only after a valid scope gate.
@@ -133,7 +136,7 @@ def run(path,worker,parallel=4):
                     db.execute('INSERT INTO attempts(role,started) VALUES (?,?)',(role,time.time())); db.execute("UPDATE tasks SET status='running',started=? WHERE role=?",(time.time(),role))
                 active[pool.submit(worker,role,ctx)]=role; progress=True
             if active:
-                done,_=cf.wait(active,return_when=cf.FIRST_COMPLETED)
+                done,_=cf.wait(active,timeout=.2 if control is not None else None,return_when=cf.FIRST_COMPLETED)
                 for future in done:
                     role=active.pop(future)
                     try:
@@ -144,6 +147,7 @@ def run(path,worker,parallel=4):
                         message=str(e) if isinstance(e,WorkerError) else 'worker failure; no automatic retry'
                         with db: db.execute("UPDATE tasks SET status='failed',error=?,ended=? WHERE role=?",(message,time.time(),role))
                 continue
+            if control is not None and control() != 'run': break
             if all(r['status'] in TERMINAL for r in rows(db).values()): break
             if not progress: raise WorkerError('unresolvable task graph')
     return report(path)

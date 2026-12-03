@@ -1,0 +1,15 @@
+---
+name: research-command-center
+description: "Use for Co-Scientist v4.1 deployment, authenticated research projects, durable queue, dashboard, pause/cancel/resume, API usage and security checks."
+---
+# Research Command Center v4.1
+
+Apply [biomedical scope and governance](../co-scientist/references/biomedical-scope.md). Human PI controls scientific decisions. Only authorized public or de-identified data, never identifiable patient data or secrets in research prompts. Both committees are advisory, not real institutional approval.
+
+Read [deployment and operation guide](references/deployment.md). The optional FastAPI backend and browser dashboard are in `scripts/`. This is executable code, not a hosted service or MCP endpoint; installing this skill does not launch or connect it. Use only supported tools or provide instructions for a user-controlled host. Do not ask for keys in chat, commit credentials, start paid work without explicit authorization, or claim a deployment/model call occurred without evidence.
+
+A dedicated server process owns a SQLite job queue and separate per-job databases, using the existing independent runtime with a cooperative control callback. Default worker mode is disabled; fixture mode uses synthetic deterministic workers only. Live mode requires an operator-configured model, OpenAI API key, and explicit cost confirmation for each job. Authenticate each request using operator-provisioned, high-entropy bearer tokens (SHA-256 digests in configuration); every project/job belongs to one user. There is no registration, OAuth, institutional SSO, multi-node coordination or managed hosting. Use HTTPS for non-loopback access, secure data directory and operational controls. No patient data, because local database encryption and clinical compliance are not provided.
+
+Queue states: queued, running, pausing, paused, cancelling, cancelled, completed, partial, failed. Pause/cancel stop new dispatch, not in-flight API calls; cancellation is terminal. Resume a paused project with the same mode and persisted state; completed tasks are not repeated. On restart uncertain in-flight attempts are marked failed, never silently retried, and interrupted jobs pause (cancelling jobs become cancelled). One job at a time per instance; up to eight worker slots per job, with actual concurrency limited by dependencies. Budget is a hard attempt cap and per-call output cap, not a hard dollar limit. Report measured tokens, unmeasured attempts and optional configured-rate estimates; mock usage is synthetic and no invoice is inferred.
+
+Use /command-center setup, /command-center status, /command-center security and natural language. Do not pretend to call REST routes without a real reachable server and authorized client. Existing plugin workflows and CLI remain available; the command center does not change the original biomedical scope, evidence constraints, tournament or simulated committee protocols. For literature retrieval use the existing NCBI tools; the worker runtime accepts supplied evidence and does not independently browse.
