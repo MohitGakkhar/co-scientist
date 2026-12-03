@@ -28,3 +28,6 @@ Require evidence-to-claim alignment, explicit falsifiers, reproducibility, safet
 
 ## v3.2 multi-agent routing
 For multi-agent or integrated team work use [multi-agent orchestration](../multi-agent-orchestration/SKILL.md). Substantive protocols require distinct advisory [scientific committee](../scientific-committee/SKILL.md) and [ethics committee](../ethics-committee/SKILL.md) reviews; preserve biomedical scope, existing rubric, dissent and human PI authority. These skills coordinate reasoning roles, not guaranteed independent workers or actual approvals.
+
+## v4 external execution
+For actual independent API workers, persistent checkpoints or parallel execution, read [Independent Runtime](../independent-runtime/SKILL.md). Use only an explicitly configured, authorized runtime with actual results; never imply local/remote access or a running server merely because the script is packaged. Otherwise retain the existing sequential role workflow.

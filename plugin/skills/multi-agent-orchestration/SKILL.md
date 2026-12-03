@@ -21,3 +21,6 @@ Detect actual worker capabilities first. If independent worker tools are present
 
 ## Commands
 `/multiagent [question]` runs integrated work; `/agents` lists selected roles and task graph; `/agents status` reports actual completion from current context or checkpoint; `/agents review` invokes appropriate review; `/scientific-committee` and `/ethics-committee` invoke separate advisory reviews; `/agents export` returns a portable ledger. These are conversation conventions, not installed worker APIs. Existing /team and /institute workflows remain valid. See [acceptance cases](references/acceptance-cases.md).
+
+## v4 external execution
+For actual independent API workers, persistent checkpoints or parallel execution, read [Independent Runtime](../independent-runtime/SKILL.md). Use only an explicitly configured, authorized runtime with actual results; never imply local/remote access or a running server merely because the script is packaged. Otherwise retain the existing sequential role workflow.

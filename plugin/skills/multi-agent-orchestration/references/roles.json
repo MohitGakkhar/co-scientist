@@ -1,5 +1,5 @@
 {
-  "version": "3.2.0",
+  "version": "4.0.0",
   "max_active_per_stage": 12,
   "max_hierarchy_levels": 3,
   "roles": [

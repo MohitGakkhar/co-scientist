@@ -1,6 +1,6 @@
 {
   "name": "ai-co-scientist",
-  "version": "3.2.0",
+  "version": "4.0.0",
   "description": "Healthcare and biomedical research institute with NCBI E-utilities adapter, evidence synthesis, clinical research, reproducible analysis and user-controlled research vault workflows.",
   "author": {
     "name": "Dr. Mohit Gakkhar"
@@ -17,7 +17,7 @@
         ],
         "developerName": "Dr. Mohit Gakkhar",
         "displayName": "Co-Scientist",
-        "longDescription": "AI-assisted research workflows for clinicians, biomedical scientists and healthcare researchers. Generate, challenge and rank testable hypotheses; develop literature searches, evidence syntheses, clinical study protocols, meta-analyses, reproducible analysis plans, research checkpoints and manuscript drafts. Includes simulated scientific and ethics review perspectives. NCBI adapter execution requires a compatible network-enabled runtime; live retrieval is not guaranteed. Uses available host tools and clearly labels access limitations, unverified evidence and planned versus completed work. For research assistance only; not an autonomous clinical decision system, institutional ethics approval or replacement for qualified human oversight. Do not enter identifiable patient data. Adds explicit multi-agent task coordination, a 17-role registry and dedicated simulated scientific and ethics review committees.",
+        "longDescription": "Biomedical research assistant with 18 research skills and 17 defined roles. Includes an optional external Python runtime that schedules separate AI API requests, up to eight concurrent workers, persistent SQLite task state and scientific/ethics advisory gates. Requires a user-configured API key, compatible model and running computer or server. No hosted runtime or live API validation is claimed. Research assistance only; not clinical advice, institutional approval or independent scientific replication.",
         "shortDescription": "Biomedical research assistant",
         "logo": "./assets/logo.png",
         "composerIcon": "./assets/logo.png",
@@ -41,7 +41,7 @@
         "commerce_description": "Co-Scientist is offered free of charge and does not sell products or process payments. ChatGPT or optional third-party services may have their own access terms or charges."
       },
       "publication": {
-        "release_notes": "GitHub distribution 3.2.0: 17 skills and 17 defined research roles, dedicated multi-agent orchestration, scientific and ethics committee advisory reviews. Independent workers require actual host capability. Live NCBI and end-to-end host validation remain unverified.",
+        "release_notes": "GitHub distribution 4.0.0: external Python worker scheduler, independent API requests, bounded parallelism, persistent SQLite checkpoints, dependency and committee gates. Eight offline mock-worker tests passed; live API and server deployment unverified.",
         "countries": []
       }
     }
