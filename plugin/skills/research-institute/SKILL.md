@@ -31,3 +31,7 @@ For multi-agent or integrated team work use [multi-agent orchestration](../multi
 
 ## v4 external execution
 For actual independent API workers, persistent checkpoints or parallel execution, read [Independent Runtime](../independent-runtime/SKILL.md). Use only an explicitly configured, authorized runtime with actual results; never imply local/remote access or a running server merely because the script is packaged. Otherwise retain the existing sequential role workflow.
+
+
+## v5–v10 Discovery OS routing
+Use [scientific knowledge](../scientific-knowledge/SKILL.md), [autonomous discovery](../autonomous-discovery/SKILL.md), [adaptive science](../adaptive-science/SKILL.md), [virtual institute](../virtual-institute/SKILL.md), [collaborative science](../collaborative-science/SKILL.md) and [Discovery OS](../discovery-os/SKILL.md) for the extended local workflows. The existing authenticated command center and API runner are unchanged; the OS ledger is a separate optional local tool with manual handoffs. No new server or live external integrations are implied.

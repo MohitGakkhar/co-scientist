@@ -8,7 +8,7 @@
     ],
     "developerName": "Dr. Mohit Gakkhar",
     "displayName": "Co-Scientist",
-    "longDescription": "Biomedical research assistant with 19 skills and 17 defined roles. Optional Python worker runtime and authenticated FastAPI Research Command Center with persistent single-instance SQLite queue, project isolation, cooperative pause/cancel/resume, browser dashboard and recorded token usage with configurable cost estimates. Local fixture integration/security tests and existing runtime tests passed. Requires user-managed infrastructure, API credentials, model and cost authorization for live execution. No cloud backend or live AI connection is claimed. Research assistance only, not clinical advice or institutional approval.",
+    "longDescription": "Co-Scientist 10.0 is a biomedical research assistant with 25 skills and 17 defined roles. It preserves the optional independent Python worker runtime and authenticated FastAPI command center. New local Discovery OS foundations: four bounded public literature adapters, evidence provenance and explicit graph edges, logged hypothesis Elo comparisons, reproducible statistics, held-out calibration, advisory model routing, research portfolios, aggregate-only multi-site synthesis, and ordered scientific/ethics/PI attestations. 46 offline tests passed across the new and retained local modules. No hosted backend, live provider connectivity, automated laboratory, secure federation, independently validated clinical workflow or autonomous model training is claimed.",
     "shortDescription": "Biomedical research assistant",
     "logo": "./assets/logo.png",
     "composerIcon": "./assets/logo.png",
@@ -19,7 +19,7 @@
     "termsOfServiceURL": "https://mohitgakkhar.github.io/co-scientist/terms.html"
   },
   "name": "ai-co-scientist",
-  "version": "4.1.0",
+  "version": "10.0.0",
   "description": "Healthcare and biomedical research institute with NCBI E-utilities adapter, evidence synthesis, clinical research, reproducible analysis and user-controlled research vault workflows.",
   "author": {
     "name": "Dr. Mohit Gakkhar"
